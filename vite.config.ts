@@ -9,5 +9,5 @@ export default defineConfig({
       "@": path.resolve(__dirname, "./src"),
     },
   },
-  base: "/Waterfall_VideoGame_Website/",
+  base: "/React_Waterfall_VideoGame/",
 });

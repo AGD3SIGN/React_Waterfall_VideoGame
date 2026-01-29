@@ -2,7 +2,7 @@
   "name": "waterfall-video-game-website",
   "version": "0.1.0",
   "private": true,
-  "homepage": "https://AGD3SIGN.github.io/Waterfall_VideoGame_Website",
+  "homepage": "https://AGD3SIGN.github.io/React_Waterfall_VideoGame",
   "scripts": {
     "dev": "vite",
     "build": "tsc && vite build",
