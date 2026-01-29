@@ -1,44 +1,6 @@
 import { Link } from "react-router-dom";
 import { FadeUp, StaggerContainer, StaggerItem } from "@/components/motion";
-
-const games = [
-  {
-    id: "echoes-of-eternity",
-    title: "Echoes of Eternity",
-    genre: "Action RPG",
-    year: "2020",
-    image: "/images/game-1.jpg",
-    description:
-      "A sweeping journey through time and memory, where every choice echoes across millennia.",
-  },
-  {
-    id: "silent-meridian",
-    title: "Silent Meridian",
-    genre: "Atmospheric Horror",
-    year: "2022",
-    image: "/images/game-2.jpg",
-    description:
-      "In the space between heartbeats, terror finds its home. Where silence speaks louder than screams.",
-  },
-  {
-    id: "crimson-dawn",
-    title: "Crimson Dawn",
-    genre: "Open World Adventure",
-    year: "2024",
-    image: "/images/game-3.jpg",
-    description:
-      "From the ashes of the old world, a new day rises. Explore, survive, and rebuild.",
-  },
-  {
-    id: "void-walker",
-    title: "Void Walker",
-    genre: "Sci-Fi Exploration",
-    year: "Coming 2026",
-    image: "/images/game-4.jpg",
-    description:
-      "Beyond the edge of known space lies something waiting. Something ancient. Something alive.",
-  },
-];
+import { games } from "@/lib/games";
 
 export function CatalogueGrid() {
   return (
@@ -65,7 +27,9 @@ export function CatalogueGrid() {
               <Link to={`/catalogue/${game.id}`} className="group block">
                 <div className="relative aspect-[16/10] overflow-hidden rounded-sm bg-card">
                   <img
-                    src={game.image || "/placeholder.svg"}
+                    src={
+                      game.image || `${import.meta.env.BASE_URL}placeholder.svg`
+                    }
                     alt={game.title}
                     className="absolute inset-0 w-full h-full object-cover transition-transform duration-700 group-hover:scale-105"
                   />

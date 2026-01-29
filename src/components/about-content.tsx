@@ -43,7 +43,7 @@ export function AboutContent() {
       <section className="relative min-h-[70vh] flex items-end overflow-hidden">
         <div className="absolute inset-0">
           <img
-            src="/images/about-hero.jpg"
+            src={`${import.meta.env.BASE_URL}images/about-hero.jpg`}
             alt="Waterfall studio"
             className="absolute inset-0 w-full h-full object-cover"
           />
@@ -117,7 +117,7 @@ export function AboutContent() {
             <FadeUp delay={0.2}>
               <div className="relative aspect-[4/5] rounded-sm overflow-hidden">
                 <img
-                  src="/images/about-team.jpg"
+                  src={`${import.meta.env.BASE_URL}images/about-team.jpg`}
                   alt="Waterfall team at work"
                   className="absolute inset-0 w-full h-full object-cover"
                 />

@@ -2,29 +2,9 @@ import { Link } from "react-router-dom";
 import { Button } from "@/components/ui/button";
 import { FadeUp, StaggerContainer, StaggerItem } from "@/components/motion";
 
-const games = [
-  {
-    id: "echoes-of-eternity",
-    title: "Echoes of Eternity",
-    genre: "Action RPG",
-    image: "/images/game-1.jpg",
-    description: "A sweeping journey through time and memory",
-  },
-  {
-    id: "silent-meridian",
-    title: "Silent Meridian",
-    genre: "Atmospheric Horror",
-    image: "/images/game-2.jpg",
-    description: "Where silence speaks louder than screams",
-  },
-  {
-    id: "crimson-dawn",
-    title: "Crimson Dawn",
-    genre: "Open World Adventure",
-    image: "/images/game-3.jpg",
-    description: "A new day rises from the ashes",
-  },
-];
+import { games as allGames } from "@/lib/games";
+
+const games = allGames.slice(0, 3);
 
 export function CataloguePreview() {
   return (
@@ -74,9 +54,7 @@ export function CataloguePreview() {
               >
                 <img
                   src={
-                    game.image
-                      ? `${import.meta.env.BASE_URL}${game.image.slice(1)}`
-                      : `${import.meta.env.BASE_URL}placeholder.svg`
+                    game.image || `${import.meta.env.BASE_URL}placeholder.svg`
                   }
                   alt={game.title}
                   className="absolute inset-0 w-full h-full object-cover transition-transform duration-700 group-hover:scale-105"

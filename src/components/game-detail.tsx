@@ -14,7 +14,7 @@ export function GameDetail({ game }: GameDetailProps) {
       <section className="relative min-h-screen flex items-end overflow-hidden">
         <div className="absolute inset-0">
           <img
-            src={game.heroImage || "/placeholder.svg"}
+            src={game.heroImage || `${import.meta.env.BASE_URL}placeholder.svg`}
             alt={game.title}
             className="absolute inset-0 w-full h-full object-cover"
           />
