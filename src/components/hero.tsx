@@ -25,7 +25,7 @@ export function Hero() {
       {/* Hero background image with overlay */}
       <div className="absolute inset-0">
         <img
-          src="/images/hero-bg.jpg"
+          src={`${import.meta.env.BASE_URL}images/hero-bg.jpg`}
           alt=""
           className="absolute inset-0 w-full h-full object-cover object-center"
         />

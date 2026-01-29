@@ -73,7 +73,11 @@ export function CataloguePreview() {
                 className="group block relative aspect-[3/4] overflow-hidden rounded-sm bg-card"
               >
                 <img
-                  src={game.image || "/placeholder.svg"}
+                  src={
+                    game.image
+                      ? `${import.meta.env.BASE_URL}${game.image.slice(1)}`
+                      : `${import.meta.env.BASE_URL}placeholder.svg`
+                  }
                   alt={game.title}
                   className="absolute inset-0 w-full h-full object-cover transition-transform duration-700 group-hover:scale-105"
                 />
